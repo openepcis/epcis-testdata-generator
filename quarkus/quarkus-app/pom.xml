@@ -146,30 +146,6 @@
                 <quarkus.native.additional-build-args>--initialize-at-run-time=io.openepcis.model.rest.servlet.ServletSupport</quarkus.native.additional-build-args>
             </properties>
         </profile>
-        <profile>
-            <id>generate-ui</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <artifactId>exec-maven-plugin</artifactId>
-                        <groupId>org.codehaus.mojo</groupId>
-                        <executions>
-                            <execution>
-                                <id>integrate ui into rest api</id>
-                                <phase>generate-sources</phase>
-                                <goals>
-                                    <goal>exec</goal>
-                                </goals>
-                                <configuration>
-                                    <executable>${project.basedir}/scripts/generate-ui.sh</executable>
-                                </configuration>
-                            </execution>
-                        </executions>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-
     </profiles>
 
     <dependencies>
