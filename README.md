@@ -209,7 +209,7 @@ EPCISEventGenerator.generate(inputTemplate)
 | [quarkus/runtime](quarkus/runtime), [quarkus/deployment](quarkus/deployment) | Quarkus extension, so the generator can be used from a Quarkus application. |
 | [quarkus/quarkus-app](quarkus/quarkus-app) | The runnable application. Produces the uber jar and the container image. |
 
-The [testdata-generator-ui](testdata-generator-ui) folder holds the Nuxt.js/Vue.js front end, which is built and run on its own and is not part of the Maven build.
+This repository contains the generator library and the REST service only. For a web interface, use the hosted [Event Data Generator](https://tools.openepcis.io/ui/event-data-generator) or [Event Data Designer](https://tools.openepcis.io/ui/event-data-designer).
 
 ## Building
 
